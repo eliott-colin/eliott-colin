@@ -1,41 +1,33 @@
-# 👋 Salut, moi c’est Eliott
+<img width="100%" alt="Eliott Colin, étudiant en informatique, Software Engineer" src="./assets/hero.svg">
 
-🎓 Étudiant en informatique   
-💻 Passionné par **le développement web et logiciel**  
+<p align="center">
+  <a href="https://eliott-colin.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/eliott-colin">LinkedIn</a> &nbsp;·&nbsp; <a href="https://twitter.com/eliott_dev_">X</a> &nbsp;·&nbsp; <img align="center" alt="Vues du profil" src="https://komarev.com/ghpvc/?username=eliott-colin&label=vues&color=3fae1f&style=flat-square">
+</p>
 
----
+### Projets
 
-## 📊 Stats GitHub
-<!--![Stats GitHub](https://github-readme-stats.vercel.app/api?username=eliott-colin&show_icons=true&theme=tokyonight)-->
-<img src="https://pixel-profile.vercel.app/api/github-stats?username=eliott-colin&dithering=true&color=green&screen_effect=true&pixelate_avatar=true&include_all_commits=true&background=black">
-<!--[![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=eliott-colin&layout=compact&theme=tokyonight&cache_seconds=180)](https://github.com/eliott-colin)-->
+<p align="center">
+  <a href="https://github.com/eliott-colin/cube-empire"><img width="410" alt="cube-empire : jeu de stratégie 4X sur une planète carrée, contre l'IA ou en ligne. Expo, TypeScript, Supabase" src="./assets/cards/cube-empire.svg"></a>
+  <a href="https://github.com/eliott-colin/booklist"><img width="410" alt="booklist : suivi de lecture personnel, connecté à Open Library. Next.js, TypeScript, Redis" src="./assets/cards/booklist.svg"></a>
+  <a href="https://github.com/eliott-colin/claude-buddy-skin"><img width="410" alt="claude-buddy-skin : mod Claude Code, un logo ASCII ou braille animé à l'accueil. TypeScript" src="./assets/cards/claude-buddy-skin.svg"></a>
+  <a href="https://github.com/eliott-colin/Archetype"><img width="410" alt="archetype : boutique e-commerce front-end, avec panier et chatbot. React, Vite" src="./assets/cards/archetype.svg"></a>
+  <a href="https://github.com/eliott-colin/clicker-game"><img width="410" alt="clickémon : clicker Pokémon, jouable en ligne. React" src="./assets/cards/clickemon.svg"></a>
+  <a href="https://github.com/eliott-colin/maxeur"><img width="410" alt="maxeur : bot Discord de points et de classement. Python" src="./assets/cards/maxeur.svg"></a>
+</p>
 
+<p align="center">
+  À essayer en ligne : <a href="https://clickemon.netlify.app/">clickémon</a> &nbsp;·&nbsp; <a href="https://archetype-opal.vercel.app">archetype</a>
+</p>
 
----
+### Stack
 
+| | |
+| :-- | :-- |
+| **Langages** | TypeScript, JavaScript, Python, PHP |
+| **Front** | React, Next.js, React Native |
+| **Back** | Node.js, Express, Supabase |
+| **Outils** | Git, Docker, Vercel, Expo |
 
+### Contributions
 
-
-## 🕹️ Projets
-- [Mood-sense](https://github.com/eliott-colin/Mood-sense/) – Site web pour la santé mentale des étudiants 
-- [Clickémon](https://github.com/eliott-colin/clicker-game) – Clicker Pokémon
-- [Portfolio](https://github.com/eliott-colin/portfolio-vite) – Portfolio
-- [Discord Bot](https://github.com/eliott-colin/maxeur) – Bot discord pour faire un classement dans un serveur 
-
----
-
-## 🌍 Me retrouver
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eliott-blue?logo=linkedin)](https://linkedin.com/in/eliott-colin)  
-[![Twitter](https://img.shields.io/badge/Twitter-@eliott_dev_-1DA1F2?logo=twitter)](https://twitter.com/eliott_dev_)  
-
----
-
-
-
-## 🎨 Badges
-
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&style=for-the-badge)  
-![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&style=for-the-badge)  
-![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-FF69B4?style=for-the-badge)   
-
-
+<img width="100%" alt="Graphe de contributions" src="https://github-readme-activity-graph.vercel.app/graph?username=eliott-colin&bg_color=050805&color=7fd14a&line=a4ff2b&point=efffd9&area=true&area_color=39e639&radius=14&hide_border=true&hide_title=true&height=300">
